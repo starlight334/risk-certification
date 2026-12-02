@@ -1,0 +1,305 @@
+{
+  "source": "04_theory_advance\\PAPER_E_BUNDLE\\paperE_threshold_adaptive_spec_v2.json",
+  "design": "K=3, target all-fail atom; threshold tau=0.25; two-law class {pA,pB}. A depth-2 adaptive tree queries {1} first; below the cut it queries {0,1}, above the cut it queries {0,2}. Fixed budget-2 queries are the 15 proper-marginal pairs. This is a margin-robust version of the E5 separation.",
+  "tau": 0.25,
+  "lawA": [
+    0.020211,
+    0.053391,
+    0.344282,
+    0.032835,
+    0.03949,
+    0.302702,
+    0.148364,
+    0.058725
+  ],
+  "lawB": [
+    0.006955,
+    0.015388,
+    0.222303,
+    0.039088,
+    0.028775,
+    0.206861,
+    0.064974,
+    0.415656
+  ],
+  "first_query": "1",
+  "first_query_value_A": 0.590861,
+  "first_query_value_B": 0.731708,
+  "cut": 0.6612845,
+  "branch_low": {
+    "query": "{0, 1}",
+    "interval_A": [
+      0.0,
+      0.098215
+    ],
+    "action_A": "reject"
+  },
+  "branch_high": {
+    "query": "{0, 2}",
+    "interval_B": [
+      0.354225,
+      0.622517
+    ],
+    "action_B": "deploy"
+  },
+  "fixed_pairs_total": 15,
+  "fixed_pairs_settling_both": 0,
+  "fixed_pairs": [
+    {
+      "pair": [
+        "0",
+        "1"
+      ],
+      "action_A": "audit",
+      "interval_A": [
+        0.0,
+        0.45430800000000005
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.66668
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "0",
+        "2"
+      ],
+      "action_A": "audit",
+      "interval_A": [
+        0.0,
+        0.45430800000000005
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.66668
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "0",
+        "{0, 1}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.098215
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.444431
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "0",
+        "{0, 2}"
+      ],
+      "action_A": "audit",
+      "interval_A": [
+        0.0,
+        0.36142700000000005
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.622517
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "0",
+        "{1, 2}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.207089
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.14731000000000005,
+        0.48063
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "1",
+        "2"
+      ],
+      "action_A": "audit",
+      "interval_A": [
+        0.0,
+        0.542626
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.726579
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "1",
+        "{0, 1}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.098215
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.444431
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "1",
+        "{0, 2}"
+      ],
+      "action_A": "audit",
+      "interval_A": [
+        0.0,
+        0.36142700000000005
+      ],
+      "action_B": "deploy",
+      "interval_B": [
+        0.354225,
+        0.622517
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "1",
+        "{1, 2}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.207089
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.48063
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "2",
+        "{0, 1}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.098215
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.17101,
+        0.444431
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "2",
+        "{0, 2}"
+      ],
+      "action_A": "audit",
+      "interval_A": [
+        0.0,
+        0.36142700000000005
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.622517
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "2",
+        "{1, 2}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.207089
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.48063
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "{0, 1}",
+        "{0, 2}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.098215
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.06694800000000001,
+        0.444431
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "{0, 1}",
+        "{1, 2}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.098215
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.0,
+        0.444431
+      ],
+      "settles_both": false
+    },
+    {
+      "pair": [
+        "{0, 2}",
+        "{1, 2}"
+      ],
+      "action_A": "reject",
+      "interval_A": [
+        0.0,
+        0.207089
+      ],
+      "action_B": "audit",
+      "interval_B": [
+        0.10314699999999999,
+        0.48063
+      ],
+      "settles_both": false
+    }
+  ],
+  "conclusion": "The depth-2 adaptive tree settles both laws; no fixed pair of two queries settles both."
+}

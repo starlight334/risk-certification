@@ -1,0 +1,12 @@
+{
+  "target": 0.1728395061728395,
+  "max_nodes": 3000,
+  "processed": 1500,
+  "created": 3000,
+  "remaining": 495,
+  "pruned": 1006,
+  "infeasible": 0,
+  "best_upper_bound": 0.25,
+  "elapsed_sec": 9.373168230056763,
+  "proved": false
+}

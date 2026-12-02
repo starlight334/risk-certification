@@ -1,0 +1,75 @@
+{
+  "script": "v63_paperE",
+  "n_checks": 10,
+  "n_failed": 0,
+  "checks": [
+    {
+      "label": "A_two_forms_agree",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "B_fiber_max_matches_value",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "B_argmax_matches_formula",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "C_matches_closed_form",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "D_lower_holds",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "D_upper_holds",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "E_growth_towards_one",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "E_consistent_with_pinching",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "F_root_satisfies_poly",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "F_matches_paper",
+      "pass_": true,
+      "detail": ""
+    }
+  ],
+  "claims": {
+    "A_pairs": "361.000000",
+    "A_worst_form_gap": "0.000000000000000",
+    "B_cases": "7.000000",
+    "B_worst_value_gap": "0.000000000000",
+    "B_worst_argmax_gap": "0.000000",
+    "C_value": "0.17316461776530520",
+    "C_exact": "0.17316461776530523",
+    "C_gap": "0.00000000000000003",
+    "D_pairs": "1102.000000",
+    "D_min_slack_lower": "0.000000000000",
+    "D_max_excess_upper": "0.000000000000",
+    "E_NF_1e3": "0.945758",
+    "E_NF_1e6": "0.998238",
+    "F_t_star": "1.638345026792",
+    "F_G_inf": "0.208350489537864"
+  },
+  "extra": {}
+}

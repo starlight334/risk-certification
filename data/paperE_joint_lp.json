@@ -1,0 +1,359 @@
+{
+  "design": "K=4, r=2 joint linear-functional drift LP: exact compatible-set bound vs interval arithmetic",
+  "K": 4,
+  "r": 2,
+  "seed": 20261102,
+  "n_atoms": 16,
+  "n_candidates": 4,
+  "n_observed_marginals": 10,
+  "candidates": {
+    "7": {
+      "mask": 7,
+      "members": [
+        0,
+        1,
+        2
+      ],
+      "p_true": 0.16302516271726178,
+      "L": 0.13551149774714727,
+      "U": 0.2869353419993362
+    },
+    "11": {
+      "mask": 11,
+      "members": [
+        0,
+        1,
+        3
+      ],
+      "p_true": 0.16285004758293198,
+      "L": 0.11656031894178426,
+      "U": 0.2417353493703684
+    },
+    "13": {
+      "mask": 13,
+      "members": [
+        0,
+        2,
+        3
+      ],
+      "p_true": 0.2426885070215299,
+      "L": 0.15661137624280935,
+      "U": 0.29278996884181574
+    },
+    "14": {
+      "mask": 14,
+      "members": [
+        1,
+        2,
+        3
+      ],
+      "p_true": 0.20394616701573537,
+      "L": 0.1623633896546598,
+      "U": 0.28753842008324393
+    }
+  },
+  "pairs": [
+    {
+      "S": "7",
+      "T": "11",
+      "S_members": [
+        0,
+        1,
+        2
+      ],
+      "T_members": [
+        0,
+        1,
+        3
+      ],
+      "pS_true": 0.16302516271726178,
+      "pT_true": 0.16285004758293198,
+      "known_diff": 0.00017511513432980075,
+      "joint_max": 0.10230486777443906,
+      "joint_min": -0.09090070985793877,
+      "interval_upper": 0.17037502305755192,
+      "gap_interval_minus_joint": 0.06807015528311286,
+      "joint_radius_for_positive": 0.05115243388721953,
+      "interval_radius_for_positive": 0.08518751152877596,
+      "known_radius_for_positive": 8.755756716490037e-05
+    },
+    {
+      "S": "14",
+      "T": "11",
+      "S_members": [
+        1,
+        2,
+        3
+      ],
+      "T_members": [
+        0,
+        1,
+        3
+      ],
+      "pS_true": 0.20394616701573537,
+      "pT_true": 0.16285004758293198,
+      "known_diff": 0.04109611943280339,
+      "joint_max": 0.1044167776096972,
+      "joint_min": -0.06868541086208019,
+      "interval_upper": 0.17097810114145967,
+      "gap_interval_minus_joint": 0.06656132353176247,
+      "joint_radius_for_positive": 0.0522083888048486,
+      "interval_radius_for_positive": 0.08548905057072984,
+      "known_radius_for_positive": 0.020548059716401695
+    },
+    {
+      "S": "14",
+      "T": "7",
+      "S_members": [
+        1,
+        2,
+        3
+      ],
+      "T_members": [
+        0,
+        1,
+        2
+      ],
+      "pS_true": 0.20394616701573537,
+      "pT_true": 0.16302516271726178,
+      "known_diff": 0.04092100429847359,
+      "joint_max": 0.12082875647839092,
+      "joint_min": -0.09650154764727403,
+      "interval_upper": 0.15202692233609666,
+      "gap_interval_minus_joint": 0.03119816585770574,
+      "joint_radius_for_positive": 0.06041437823919546,
+      "interval_radius_for_positive": 0.07601346116804833,
+      "known_radius_for_positive": 0.020460502149236795
+    },
+    {
+      "S": "7",
+      "T": "13",
+      "S_members": [
+        0,
+        1,
+        2
+      ],
+      "T_members": [
+        0,
+        2,
+        3
+      ],
+      "pS_true": 0.16302516271726178,
+      "pT_true": 0.2426885070215299,
+      "known_diff": -0.07966334430426811,
+      "joint_max": 0.09937755435319931,
+      "joint_min": -0.15727847109466842,
+      "interval_upper": 0.13032396575652683,
+      "gap_interval_minus_joint": 0.030946411403327517,
+      "joint_radius_for_positive": 0.049688777176599655,
+      "interval_radius_for_positive": 0.06516198287826341,
+      "known_radius_for_positive": 0.0
+    },
+    {
+      "S": "7",
+      "T": "14",
+      "S_members": [
+        0,
+        1,
+        2
+      ],
+      "T_members": [
+        1,
+        2,
+        3
+      ],
+      "pS_true": 0.16302516271726178,
+      "pT_true": 0.20394616701573537,
+      "known_diff": -0.04092100429847359,
+      "joint_max": 0.09650154764727403,
+      "joint_min": -0.12082875647839092,
+      "interval_upper": 0.12457195234467638,
+      "gap_interval_minus_joint": 0.02807040469740235,
+      "joint_radius_for_positive": 0.048250773823637017,
+      "interval_radius_for_positive": 0.06228597617233819,
+      "known_radius_for_positive": 0.0
+    },
+    {
+      "S": "14",
+      "T": "13",
+      "S_members": [
+        1,
+        2,
+        3
+      ],
+      "T_members": [
+        0,
+        2,
+        3
+      ],
+      "pS_true": 0.20394616701573537,
+      "pT_true": 0.2426885070215299,
+      "known_diff": -0.03874234000579452,
+      "joint_max": 0.11027881723055982,
+      "joint_min": -0.1304265791871559,
+      "interval_upper": 0.13092704384043458,
+      "gap_interval_minus_joint": 0.020648226609874754,
+      "joint_radius_for_positive": 0.05513940861527991,
+      "interval_radius_for_positive": 0.06546352192021729,
+      "known_radius_for_positive": 0.0
+    },
+    {
+      "S": "13",
+      "T": "11",
+      "S_members": [
+        0,
+        2,
+        3
+      ],
+      "T_members": [
+        0,
+        1,
+        3
+      ],
+      "pS_true": 0.2426885070215299,
+      "pT_true": 0.16285004758293198,
+      "known_diff": 0.07983845943859791,
+      "joint_max": 0.15727847109466842,
+      "joint_min": -0.08157396174695708,
+      "interval_upper": 0.17622964990003148,
+      "gap_interval_minus_joint": 0.018951178805363067,
+      "joint_radius_for_positive": 0.07863923554733421,
+      "interval_radius_for_positive": 0.08811482495001574,
+      "known_radius_for_positive": 0.039919229719298954
+    },
+    {
+      "S": "11",
+      "T": "7",
+      "S_members": [
+        0,
+        1,
+        3
+      ],
+      "T_members": [
+        0,
+        1,
+        2
+      ],
+      "pS_true": 0.16285004758293198,
+      "pT_true": 0.16302516271726178,
+      "known_diff": -0.00017511513432980075,
+      "joint_max": 0.09090070985793877,
+      "joint_min": -0.10230486777443906,
+      "interval_upper": 0.10622385162322112,
+      "gap_interval_minus_joint": 0.01532314176528235,
+      "joint_radius_for_positive": 0.045450354928969386,
+      "interval_radius_for_positive": 0.05311192581161056,
+      "known_radius_for_positive": 0.0
+    },
+    {
+      "S": "11",
+      "T": "14",
+      "S_members": [
+        0,
+        1,
+        3
+      ],
+      "T_members": [
+        1,
+        2,
+        3
+      ],
+      "pS_true": 0.16285004758293198,
+      "pT_true": 0.20394616701573537,
+      "known_diff": -0.04109611943280339,
+      "joint_max": 0.06868541086208019,
+      "joint_min": -0.1044167776096972,
+      "interval_upper": 0.0793719597157086,
+      "gap_interval_minus_joint": 0.010686548853628408,
+      "joint_radius_for_positive": 0.034342705431040094,
+      "interval_radius_for_positive": 0.0396859798578543,
+      "known_radius_for_positive": 0.0
+    },
+    {
+      "S": "11",
+      "T": "13",
+      "S_members": [
+        0,
+        1,
+        3
+      ],
+      "T_members": [
+        0,
+        2,
+        3
+      ],
+      "pS_true": 0.16285004758293198,
+      "pT_true": 0.2426885070215299,
+      "known_diff": -0.07983845943859791,
+      "joint_max": 0.08157396174695708,
+      "joint_min": -0.15727847109466842,
+      "interval_upper": 0.08512397312755904,
+      "gap_interval_minus_joint": 0.0035500113806019584,
+      "joint_radius_for_positive": 0.04078698087347854,
+      "interval_radius_for_positive": 0.04256198656377952,
+      "known_radius_for_positive": 0.0
+    },
+    {
+      "S": "13",
+      "T": "7",
+      "S_members": [
+        0,
+        2,
+        3
+      ],
+      "T_members": [
+        0,
+        1,
+        2
+      ],
+      "pS_true": 0.2426885070215299,
+      "pT_true": 0.16302516271726178,
+      "known_diff": 0.07966334430426811,
+      "joint_max": 0.15727847109466842,
+      "joint_min": -0.09937755435319931,
+      "interval_upper": 0.15727847109466847,
+      "gap_interval_minus_joint": 5.551115123125783e-17,
+      "joint_radius_for_positive": 0.07863923554733421,
+      "interval_radius_for_positive": 0.07863923554733424,
+      "known_radius_for_positive": 0.039831672152134054
+    },
+    {
+      "S": "13",
+      "T": "14",
+      "S_members": [
+        0,
+        2,
+        3
+      ],
+      "T_members": [
+        1,
+        2,
+        3
+      ],
+      "pS_true": 0.2426885070215299,
+      "pT_true": 0.20394616701573537,
+      "known_diff": 0.03874234000579452,
+      "joint_max": 0.1304265791871559,
+      "joint_min": -0.11027881723055982,
+      "interval_upper": 0.13042657918715594,
+      "gap_interval_minus_joint": 5.551115123125783e-17,
+      "joint_radius_for_positive": 0.06521328959357794,
+      "interval_radius_for_positive": 0.06521328959357797,
+      "known_radius_for_positive": 0.01937117000289726
+    }
+  ],
+  "max_gap_pair": {
+    "S": "7",
+    "T": "11"
+  },
+  "max_gap_interval_minus_joint": 0.06807015528311286,
+  "max_gap_interval_upper": 0.17037502305755192,
+  "max_gap_joint_max": 0.10230486777443906,
+  "max_gap_known_diff": 0.00017511513432980075,
+  "n_gap_gt_1e-6": 10,
+  "caveats": [
+    "Synthetic 16-atom law; numerical illustration of Theorem 3, not real-cell evidence.",
+    "Observed marginals are all subsets of size at most r=2, computed from a_true.",
+    "Candidates are all size-3 subsets; no budget/cost constraint."
+  ]
+}

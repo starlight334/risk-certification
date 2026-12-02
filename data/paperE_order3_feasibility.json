@@ -1,0 +1,134 @@
+{
+  "cohorts": [
+    {
+      "cohort": "CRC-VAL-7k",
+      "n": 7180,
+      "risks": {
+        "physics-resnet18-ctranspath": 0.00403899721448468,
+        "physics-resnet18-phikon": 0.001671309192200557,
+        "physics-ctranspath-phikon": 0.0012534818941504179,
+        "resnet18-ctranspath-phikon": 0.0019498607242339832
+      },
+      "best": "physics-ctranspath-phikon",
+      "second": "physics-resnet18-phikon",
+      "gap": 0.0004178272980501392,
+      "paired_var": 0.0006963012283195219,
+      "approx_n80": 24661.26778229021,
+      "approx_n90": 34160.97652016828,
+      "curve": [
+        {
+          "n": 100,
+          "prob_best": 0.0225
+        },
+        {
+          "n": 200,
+          "prob_best": 0.06
+        },
+        {
+          "n": 500,
+          "prob_best": 0.2025
+        },
+        {
+          "n": 1000,
+          "prob_best": 0.3825
+        },
+        {
+          "n": 2000,
+          "prob_best": 0.6025
+        },
+        {
+          "n": 4000,
+          "prob_best": 0.89
+        }
+      ]
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "n": 9000,
+      "risks": {
+        "physics-resnet18-ctranspath": 0.01411111111111111,
+        "physics-resnet18-phikon": 0.0074444444444444445,
+        "physics-ctranspath-phikon": 0.006333333333333333,
+        "resnet18-ctranspath-phikon": 0.006666666666666667
+      },
+      "best": "physics-ctranspath-phikon",
+      "second": "resnet18-ctranspath-phikon",
+      "gap": 0.0003333333333333339,
+      "paired_var": 0.0018889876652961443,
+      "approx_n80": 105119.54929036081,
+      "approx_n90": 145612.40268829378,
+      "curve": [
+        {
+          "n": 100,
+          "prob_best": 0.11
+        },
+        {
+          "n": 200,
+          "prob_best": 0.2125
+        },
+        {
+          "n": 500,
+          "prob_best": 0.4525
+        },
+        {
+          "n": 1000,
+          "prob_best": 0.5175
+        },
+        {
+          "n": 2000,
+          "prob_best": 0.655
+        },
+        {
+          "n": 4000,
+          "prob_best": 0.8375
+        },
+        {
+          "n": 8000,
+          "prob_best": 0.9825
+        }
+      ]
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "n": 7180,
+      "risks": {
+        "physics-resnet18-ctranspath": 0.009749303621169917,
+        "physics-resnet18-phikon": 0.0072423398328690805,
+        "physics-ctranspath-phikon": 0.00584958217270195,
+        "resnet18-ctranspath-phikon": 0.007938718662952647
+      },
+      "best": "physics-ctranspath-phikon",
+      "second": "physics-resnet18-phikon",
+      "gap": 0.0013927576601671307,
+      "paired_var": 0.0025053729521379475,
+      "approx_n80": 7986.070349849441,
+      "approx_n90": 11062.365654434481,
+      "curve": [
+        {
+          "n": 100,
+          "prob_best": 0.0675
+        },
+        {
+          "n": 200,
+          "prob_best": 0.215
+        },
+        {
+          "n": 500,
+          "prob_best": 0.46
+        },
+        {
+          "n": 1000,
+          "prob_best": 0.695
+        },
+        {
+          "n": 2000,
+          "prob_best": 0.905
+        },
+        {
+          "n": 4000,
+          "prob_best": 0.995
+        }
+      ]
+    }
+  ]
+}

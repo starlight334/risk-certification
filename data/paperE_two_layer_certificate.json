@@ -1,0 +1,812 @@
+{
+  "summary": {
+    "tau0.0_delta0.0": {
+      "deploy": 12,
+      "reject": 2,
+      "audit": 22
+    },
+    "tau0.0_delta0.002": {
+      "deploy": 10,
+      "reject": 1,
+      "audit": 25
+    },
+    "tau0.0_delta0.005": {
+      "deploy": 9,
+      "reject": 0,
+      "audit": 27
+    },
+    "tau0.0_delta0.01": {
+      "deploy": 8,
+      "reject": 0,
+      "audit": 28
+    },
+    "tau0.0_delta0.02": {
+      "deploy": 2,
+      "reject": 0,
+      "audit": 34
+    },
+    "tau0.02_delta0.0": {
+      "deploy": 9,
+      "reject": 16,
+      "audit": 11
+    },
+    "tau0.02_delta0.002": {
+      "deploy": 8,
+      "reject": 16,
+      "audit": 12
+    },
+    "tau0.02_delta0.005": {
+      "deploy": 8,
+      "reject": 10,
+      "audit": 18
+    },
+    "tau0.02_delta0.01": {
+      "deploy": 4,
+      "reject": 1,
+      "audit": 31
+    },
+    "tau0.02_delta0.02": {
+      "deploy": 1,
+      "reject": 0,
+      "audit": 35
+    }
+  },
+  "rows": [
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "physics",
+      "b": "resnet18",
+      "outer_lo": -0.0724207539648205,
+      "outer_hi": 0.0724207539648205,
+      "L0": 0.0,
+      "L002": 0.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "physics",
+      "b": "ctranspath",
+      "outer_lo": 0.02799971769709995,
+      "outer_hi": 0.09735376044568245,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "physics",
+      "b": "phikon",
+      "outer_lo": 0.04415570655503867,
+      "outer_hi": 0.10013927576601671,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "deploy",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "deploy",
+        "tau0.02_delta0.005": "deploy",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "resnet18",
+      "b": "physics",
+      "outer_lo": -0.08746253669462552,
+      "outer_hi": 0.06963259428061593,
+      "L0": 0.0,
+      "L002": 0.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "resnet18",
+      "b": "ctranspath",
+      "outer_lo": 0.0033479071121417237,
+      "outer_hi": 0.05724233983286908,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "resnet18",
+      "b": "phikon",
+      "outer_lo": 0.015325622989579062,
+      "outer_hi": 0.06114206128133705,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "ctranspath",
+      "b": "physics",
+      "outer_lo": -0.04219791273919376,
+      "outer_hi": 0.004178272980501396,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "ctranspath",
+      "b": "resnet18",
+      "outer_lo": -0.02687757847735532,
+      "outer_hi": 0.0020891364902506995,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "ctranspath",
+      "b": "phikon",
+      "outer_lo": 0.00013927576601671307,
+      "outer_hi": 0.006406685236768805,
+      "L0": 4.0,
+      "L002": 1.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "reject",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "phikon",
+      "b": "physics",
+      "outer_lo": -0.033841366778190975,
+      "outer_hi": -0.009749303621169918,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "reject",
+        "tau0.0_delta0.002": "reject",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "phikon",
+      "b": "resnet18",
+      "outer_lo": -0.023674235858970917,
+      "outer_hi": -0.0005571030640668523,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "reject",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "CRC-VAL-7k",
+      "a": "phikon",
+      "b": "ctranspath",
+      "outer_lo": -0.006406685236768805,
+      "outer_hi": 0.0011142061281337046,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "physics",
+      "b": "resnet18",
+      "outer_lo": -0.09158297788144008,
+      "outer_hi": 0.1385692667184978,
+      "L0": 0.0,
+      "L002": 0.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "physics",
+      "b": "ctranspath",
+      "outer_lo": 0.06772293312600872,
+      "outer_hi": 0.18434704449627562,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "deploy",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "deploy",
+        "tau0.02_delta0.005": "deploy",
+        "tau0.02_delta0.01": "deploy",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "physics",
+      "b": "phikon",
+      "outer_lo": 0.132528133229671,
+      "outer_hi": 0.19979148894072005,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "deploy",
+        "tau0.0_delta0.02": "deploy",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "deploy",
+        "tau0.02_delta0.005": "deploy",
+        "tau0.02_delta0.01": "deploy",
+        "tau0.02_delta0.02": "deploy"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "resnet18",
+      "b": "physics",
+      "outer_lo": -0.13979148894072005,
+      "outer_hi": 0.09158297788144008,
+      "L0": 0.0,
+      "L002": 0.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "resnet18",
+      "b": "ctranspath",
+      "outer_lo": -0.009610400207324635,
+      "outer_hi": 0.10479148894072005,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "resnet18",
+      "b": "phikon",
+      "outer_lo": 0.04897257767411545,
+      "outer_hi": 0.10577777777777778,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "deploy",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "deploy",
+        "tau0.02_delta0.005": "deploy",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "ctranspath",
+      "b": "physics",
+      "outer_lo": -0.058347044496275605,
+      "outer_hi": 0.024764066614835507,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "ctranspath",
+      "b": "resnet18",
+      "outer_lo": -0.034235933385164494,
+      "outer_hi": 0.034235933385164494,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "ctranspath",
+      "b": "phikon",
+      "outer_lo": -0.0035555555555555583,
+      "outer_hi": 0.017111111111111108,
+      "L0": 0.0,
+      "L002": 1.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "phikon",
+      "b": "physics",
+      "outer_lo": -0.04479148894072005,
+      "outer_hi": 0.0038888888888888896,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "phikon",
+      "b": "resnet18",
+      "outer_lo": -0.02912482227405338,
+      "outer_hi": 0.003777777777777779,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "a": "phikon",
+      "b": "ctranspath",
+      "outer_lo": -0.017111111111111108,
+      "outer_hi": 0.005111111111111111,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "physics",
+      "b": "resnet18",
+      "outer_lo": -0.10556574191292792,
+      "outer_hi": 0.10737897123501548,
+      "L0": 0.0,
+      "L002": 0.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "physics",
+      "b": "ctranspath",
+      "outer_lo": 0.0657434502876292,
+      "outer_hi": 0.148883149507996,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "deploy",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "deploy",
+        "tau0.02_delta0.005": "deploy",
+        "tau0.02_delta0.01": "deploy",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "physics",
+      "b": "phikon",
+      "outer_lo": 0.08022812995336738,
+      "outer_hi": 0.1580779944289694,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "deploy",
+        "tau0.0_delta0.02": "deploy",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "deploy",
+        "tau0.02_delta0.005": "deploy",
+        "tau0.02_delta0.01": "deploy",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "resnet18",
+      "b": "physics",
+      "outer_lo": -0.13788036399267567,
+      "outer_hi": 0.10556574191292792,
+      "L0": 0.0,
+      "L002": 0.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "audit",
+        "tau0.02_delta0.002": "audit",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "resnet18",
+      "b": "ctranspath",
+      "outer_lo": 0.04763760070545649,
+      "outer_hi": 0.11866295264623956,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "deploy",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "deploy",
+        "tau0.02_delta0.005": "deploy",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "resnet18",
+      "b": "phikon",
+      "outer_lo": 0.05975459234891054,
+      "outer_hi": 0.12256267409470753,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "deploy",
+        "tau0.0_delta0.002": "deploy",
+        "tau0.0_delta0.005": "deploy",
+        "tau0.0_delta0.01": "deploy",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "deploy",
+        "tau0.02_delta0.002": "deploy",
+        "tau0.02_delta0.005": "deploy",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "ctranspath",
+      "b": "physics",
+      "outer_lo": -0.056682592404931925,
+      "outer_hi": 0.007381615598885796,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "ctranspath",
+      "b": "resnet18",
+      "outer_lo": -0.03788036399267565,
+      "outer_hi": 0.004735376044568251,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "ctranspath",
+      "b": "phikon",
+      "outer_lo": -0.006267409470752092,
+      "outer_hi": 0.010027855153203348,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "phikon",
+      "b": "physics",
+      "outer_lo": -0.049022425274012696,
+      "outer_hi": 0.006128133704735375,
+      "L0": 4.0,
+      "L002": 4.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "audit",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "phikon",
+      "b": "resnet18",
+      "outer_lo": -0.03328426371412412,
+      "outer_hi": 0.004874651810584961,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "a": "phikon",
+      "b": "ctranspath",
+      "outer_lo": -0.010027855153203348,
+      "outer_hi": 0.006267409470752092,
+      "L0": 0.0,
+      "L002": 2.0,
+      "actions": {
+        "tau0.0_delta0.0": "audit",
+        "tau0.0_delta0.002": "audit",
+        "tau0.0_delta0.005": "audit",
+        "tau0.0_delta0.01": "audit",
+        "tau0.0_delta0.02": "audit",
+        "tau0.02_delta0.0": "reject",
+        "tau0.02_delta0.002": "reject",
+        "tau0.02_delta0.005": "reject",
+        "tau0.02_delta0.01": "audit",
+        "tau0.02_delta0.02": "audit"
+      }
+    }
+  ]
+}

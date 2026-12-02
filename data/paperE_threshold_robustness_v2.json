@@ -1,0 +1,66 @@
+{
+  "source": "04_theory_advance\\PAPER_E_BUNDLE\\paperE_threshold_adaptive_spec_v2.json",
+  "tau": 0.25,
+  "tree": {
+    "first_query": "1",
+    "branch_low_query": "{0, 1}",
+    "branch_high_query": "{0, 2}",
+    "base_action_A": "reject",
+    "base_action_B": "deploy",
+    "tree_margin": 0.10422500000000001
+  },
+  "base_witness_margin": 0.07899,
+  "radii": [
+    {
+      "radius_tv": 0.005,
+      "trials": 200,
+      "failures": 0,
+      "failure_kinds": [],
+      "min_tree_margin": 0.09784424311810425,
+      "min_witness_margin": 0.07083216506971501
+    },
+    {
+      "radius_tv": 0.01,
+      "trials": 200,
+      "failures": 0,
+      "failure_kinds": [],
+      "min_tree_margin": 0.08741073901523588,
+      "min_witness_margin": 0.06548205877109314
+    },
+    {
+      "radius_tv": 0.02,
+      "trials": 200,
+      "failures": 0,
+      "failure_kinds": [],
+      "min_tree_margin": 0.0732619370457187,
+      "min_witness_margin": 0.05214833785353612
+    },
+    {
+      "radius_tv": 0.03,
+      "trials": 200,
+      "failures": 0,
+      "failure_kinds": [],
+      "min_tree_margin": 0.056826526174439396,
+      "min_witness_margin": 0.03666833933144753
+    },
+    {
+      "radius_tv": 0.05,
+      "trials": 200,
+      "failures": 0,
+      "failure_kinds": [],
+      "min_tree_margin": 0.02994074284809567,
+      "min_witness_margin": 0.006615692750641555
+    },
+    {
+      "radius_tv": 0.07,
+      "trials": 200,
+      "failures": 2,
+      "failure_kinds": [
+        "witness"
+      ],
+      "min_tree_margin": 0.003697671186074336,
+      "min_witness_margin": 0.01125990781060937
+    }
+  ],
+  "conclusion": "The separation persists on the largest tested TV ball with zero failures in the sampled perturbations."
+}

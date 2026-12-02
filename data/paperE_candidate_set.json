@@ -1,0 +1,302 @@
+{
+  "cohorts": [
+    {
+      "cohort": "CRC-VAL-7k",
+      "candidates": [
+        "physics-resnet18-ctranspath",
+        "physics-resnet18-phikon",
+        "physics-ctranspath-phikon",
+        "resnet18-ctranspath-phikon"
+      ],
+      "dominance_radii": {
+        "physics-resnet18-phikon->physics-resnet18-ctranspath": 0.0003481894150417816,
+        "physics-ctranspath-phikon->physics-resnet18-ctranspath": 0.0003481894150417844,
+        "resnet18-ctranspath-phikon->physics-resnet18-ctranspath": 6.963788300835849e-05
+      },
+      "elimination_thresholds": {
+        "physics-resnet18-ctranspath": 0.0003481894150417844,
+        "physics-resnet18-phikon": 0.0,
+        "physics-ctranspath-phikon": 0.0,
+        "resnet18-ctranspath-phikon": 0.0
+      },
+      "delta_rows": [
+        {
+          "delta": 0.0,
+          "undominated": [
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 3
+        },
+        {
+          "delta": 0.0005,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.001,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.002,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.005,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.01,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.02,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.05,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        }
+      ]
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "candidates": [
+        "physics-resnet18-ctranspath",
+        "physics-resnet18-phikon",
+        "physics-ctranspath-phikon",
+        "resnet18-ctranspath-phikon"
+      ],
+      "dominance_radii": {
+        "physics-resnet18-phikon->physics-resnet18-ctranspath": 0.0013888888888888805,
+        "physics-ctranspath-phikon->physics-resnet18-ctranspath": 0.001999999999999988,
+        "resnet18-ctranspath-phikon->physics-resnet18-ctranspath": 0.001999999999999995
+      },
+      "elimination_thresholds": {
+        "physics-resnet18-ctranspath": 0.001999999999999995,
+        "physics-resnet18-phikon": 0.0,
+        "physics-ctranspath-phikon": 0.0,
+        "resnet18-ctranspath-phikon": 0.0
+      },
+      "delta_rows": [
+        {
+          "delta": 0.0,
+          "undominated": [
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 3
+        },
+        {
+          "delta": 0.0005,
+          "undominated": [
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 3
+        },
+        {
+          "delta": 0.001,
+          "undominated": [
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 3
+        },
+        {
+          "delta": 0.002,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.005,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.01,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.02,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.05,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        }
+      ]
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "candidates": [
+        "physics-resnet18-ctranspath",
+        "physics-resnet18-phikon",
+        "physics-ctranspath-phikon",
+        "resnet18-ctranspath-phikon"
+      ],
+      "dominance_radii": {},
+      "elimination_thresholds": {
+        "physics-resnet18-ctranspath": 0.0,
+        "physics-resnet18-phikon": 0.0,
+        "physics-ctranspath-phikon": 0.0,
+        "resnet18-ctranspath-phikon": 0.0
+      },
+      "delta_rows": [
+        {
+          "delta": 0.0,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.0005,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.001,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.002,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.005,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.01,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.02,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        },
+        {
+          "delta": 0.05,
+          "undominated": [
+            "physics-resnet18-ctranspath",
+            "physics-resnet18-phikon",
+            "physics-ctranspath-phikon",
+            "resnet18-ctranspath-phikon"
+          ],
+          "size": 4
+        }
+      ]
+    }
+  ]
+}

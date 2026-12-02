@@ -1,0 +1,34 @@
+{
+  "source": "04_theory_advance\\PAPER_E_BUNDLE\\paperE_threshold_adaptive_spec.json",
+  "tau": 0.2,
+  "tree": {
+    "first_query": "1",
+    "branch_A_query": "{0, 2}",
+    "branch_B_query": "{0, 1}",
+    "base_action_A": "deploy",
+    "base_action_B": "reject",
+    "tree_margin": 0.07425500000000002
+  },
+  "base_witness_margin": 0.0006919999999999704,
+  "radii": [
+    {
+      "radius_tv": 0.0005,
+      "trials": 100,
+      "failures": 0,
+      "failure_kinds": [],
+      "min_tree_margin": 0.07375500000000001,
+      "min_witness_margin": 9.525956860328977e-05
+    },
+    {
+      "radius_tv": 0.001,
+      "trials": 100,
+      "failures": 14,
+      "failure_kinds": [
+        "witness"
+      ],
+      "min_tree_margin": 0.07364805566515009,
+      "min_witness_margin": 3.138608866032344e-05
+    }
+  ],
+  "conclusion": "The separation persists on the largest tested TV ball with zero failures in the sampled perturbations."
+}

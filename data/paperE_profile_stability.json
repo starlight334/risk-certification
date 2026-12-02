@@ -1,0 +1,274 @@
+{
+  "cohorts": [
+    {
+      "cohort": "CRC-VAL-7k",
+      "n_cases": 7180,
+      "margins": {
+        "physics-resnet18-ctranspath": -0.003899721448467966,
+        "physics-resnet18-phikon": -0.0011142061281337046,
+        "physics-ctranspath-phikon": -0.0006963788300835688,
+        "resnet18-ctranspath-phikon": -0.001671309192200543
+      },
+      "best_selection": "physics-ctranspath-phikon",
+      "best_selection_margin": -0.0006963788300835688,
+      "best_selection_radius": 0.0,
+      "tau_rows": [
+        {
+          "tau": 0.001,
+          "chosen": "physics-resnet18-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "audit",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "reject"
+          },
+          "selection_margin": -0.0011142061281337046,
+          "selection_radius": 0.0,
+          "action_radius": 0.0008105849582172738,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.002,
+          "chosen": "physics-resnet18-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "deploy",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.0011142061281337046,
+          "selection_radius": 0.0,
+          "action_radius": 5.0139275766010113e-05,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.005,
+          "chosen": "physics-resnet18-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "audit",
+            "physics-resnet18-phikon": "deploy",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.0011142061281337046,
+          "selection_radius": 0.0,
+          "action_radius": 0.00305013927576601,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.01,
+          "chosen": "physics-resnet18-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "audit",
+            "physics-resnet18-phikon": "deploy",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.0011142061281337046,
+          "selection_radius": 0.0,
+          "action_radius": 0.00805013927576601,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.02,
+          "chosen": "physics-resnet18-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "audit",
+            "physics-resnet18-phikon": "deploy",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.0011142061281337046,
+          "selection_radius": 0.0,
+          "action_radius": 0.01805013927576601,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        }
+      ]
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "n_cases": 9000,
+      "margins": {
+        "physics-resnet18-ctranspath": -0.013333333333333308,
+        "physics-resnet18-phikon": -0.005111111111111122,
+        "physics-ctranspath-phikon": -0.003777777777777769,
+        "resnet18-ctranspath-phikon": -0.003888888888888886
+      },
+      "best_selection": "physics-ctranspath-phikon",
+      "best_selection_margin": -0.003777777777777769,
+      "best_selection_radius": 0.0,
+      "tau_rows": [
+        {
+          "tau": 0.001,
+          "chosen": "physics-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "reject",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "reject"
+          },
+          "selection_margin": -0.003777777777777769,
+          "selection_radius": 0.0,
+          "action_radius": 0.003111111111111107,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.002,
+          "chosen": "physics-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "reject",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "reject"
+          },
+          "selection_margin": -0.003777777777777769,
+          "selection_radius": 0.0,
+          "action_radius": 0.002111111111111107,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.005,
+          "chosen": "physics-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "reject",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.003777777777777769,
+          "selection_radius": 0.0,
+          "action_radius": 0.0003333333333333287,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.01,
+          "chosen": "physics-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "audit",
+            "physics-ctranspath-phikon": "deploy",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.003777777777777769,
+          "selection_radius": 0.0,
+          "action_radius": 0.0018888888888888861,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.02,
+          "chosen": "physics-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "audit",
+            "physics-resnet18-phikon": "audit",
+            "physics-ctranspath-phikon": "deploy",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.003777777777777769,
+          "selection_radius": 0.0,
+          "action_radius": 0.012111111111111138,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        }
+      ]
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "n_cases": 7180,
+      "margins": {
+        "physics-resnet18-ctranspath": -0.00877437325905292,
+        "physics-resnet18-phikon": -0.006128133704735361,
+        "physics-ctranspath-phikon": -0.004735376044568251,
+        "resnet18-ctranspath-phikon": -0.006128133704735375
+      },
+      "best_selection": "physics-ctranspath-phikon",
+      "best_selection_margin": -0.004735376044568251,
+      "best_selection_radius": 0.0,
+      "tau_rows": [
+        {
+          "tau": 0.001,
+          "chosen": "resnet18-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "reject",
+            "physics-ctranspath-phikon": "reject",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.006128133704735375,
+          "selection_radius": 0.0,
+          "action_radius": 0.002203342618384404,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.002,
+          "chosen": "resnet18-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "reject",
+            "physics-ctranspath-phikon": "reject",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.006128133704735375,
+          "selection_radius": 0.0,
+          "action_radius": 0.001203342618384404,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.005,
+          "chosen": "resnet18-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "reject",
+            "physics-resnet18-phikon": "audit",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "audit"
+          },
+          "selection_margin": -0.006128133704735375,
+          "selection_radius": 0.0,
+          "action_radius": 0.0022423398328690796,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.01,
+          "chosen": "resnet18-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "audit",
+            "physics-resnet18-phikon": "audit",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "deploy"
+          },
+          "selection_margin": -0.006128133704735375,
+          "selection_radius": 0.0,
+          "action_radius": 0.0006685236768802279,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        },
+        {
+          "tau": 0.02,
+          "chosen": "resnet18-ctranspath-phikon",
+          "actions": {
+            "physics-resnet18-ctranspath": "audit",
+            "physics-resnet18-phikon": "audit",
+            "physics-ctranspath-phikon": "audit",
+            "resnet18-ctranspath-phikon": "deploy"
+          },
+          "selection_margin": -0.006128133704735375,
+          "selection_radius": 0.0,
+          "action_radius": 0.010668523676880228,
+          "profile_radius": 0.0,
+          "profile_certified": false
+        }
+      ]
+    }
+  ]
+}

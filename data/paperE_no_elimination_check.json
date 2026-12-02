@@ -1,0 +1,36 @@
+{
+  "theorem": "E1 no candidate elimination",
+  "cells": [
+    {
+      "K": 4,
+      "r": 2,
+      "C": 4,
+      "checked": 14,
+      "failures": 0
+    },
+    {
+      "K": 5,
+      "r": 2,
+      "C": 10,
+      "checked": 200,
+      "failures": 0
+    },
+    {
+      "K": 5,
+      "r": 3,
+      "C": 5,
+      "checked": 30,
+      "failures": 0
+    },
+    {
+      "K": 6,
+      "r": 2,
+      "C": 20,
+      "checked": 200,
+      "failures": 0
+    }
+  ],
+  "checked_total": 444,
+  "failures_total": 0,
+  "tolerance": 1e-08
+}

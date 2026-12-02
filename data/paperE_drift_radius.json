@@ -1,0 +1,1781 @@
+{
+  "design": "TV-shift decision stability radius for the source sharp interval [lo,hi] at threshold tau",
+  "radius_definition": {
+    "deploy": "max(0, lo - tau)",
+    "reject": "max(0, tau - hi)",
+    "audit": "0 (unresolved already at delta=0)",
+    "meaning": "largest TV shift delta such that the deploy/reject decision cannot be forced to change by the shift; deploy can only degrade to audit, reject to audit"
+  },
+  "paper_b": [
+    {
+      "tau": 0.0,
+      "summary": {
+        "deploy": {
+          "n": 13,
+          "n_positive": 13,
+          "min": 0.000139275766,
+          "median": 0.082555555556,
+          "max": 0.166111111111
+        },
+        "reject": {
+          "n": 7,
+          "n_positive": 7,
+          "min": 0.000557103064,
+          "median": 0.009749303621,
+          "max": 0.011142061281
+        },
+        "audit": {
+          "n": 16,
+          "n_positive": 0,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      },
+      "cells": [
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.036629526462,
+          "hi": 0.053621169916,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.065598885794,
+          "hi": 0.078690807799,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.065598885794
+        },
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.081754874652,
+          "hi": 0.08704735376,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.081754874652
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.068662952646,
+          "hi": 0.032033426184,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.040947075209,
+          "hi": 0.051949860724,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.040947075209
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.052924791086,
+          "hi": 0.057242339833,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.052924791086
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.023398328691,
+          "hi": -0.010306406685,
+          "tau": 0.0,
+          "action": "reject",
+          "delta_star": 0.010306406685
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.008077994429,
+          "hi": 0.00208913649,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": 0.000139275766,
+          "hi": 0.004874651811,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.000139275766
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.01504178273,
+          "hi": -0.009749303621,
+          "tau": 0.0,
+          "action": "reject",
+          "delta_star": 0.009749303621
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.004874651811,
+          "hi": -0.000557103064,
+          "tau": 0.0,
+          "action": "reject",
+          "delta_star": 0.000557103064
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.00278551532,
+          "hi": 0.001114206128,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.051222222222,
+          "hi": 0.121777777778,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.134888888889,
+          "hi": 0.167555555556,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.134888888889
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.166111111111,
+          "hi": 0.183,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.166111111111
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.123,
+          "hi": 0.05,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.057555555556,
+          "hi": 0.088,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.057555555556
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.082555555556,
+          "hi": 0.099333333333,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.082555555556
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.041555555556,
+          "hi": -0.008888888889,
+          "tau": 0.0,
+          "action": "reject",
+          "delta_star": 0.008888888889
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.017444444444,
+          "hi": 0.005444444444,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": -0.003555555556,
+          "hi": 0.014555555556,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.028,
+          "hi": -0.011111111111,
+          "tau": 0.0,
+          "action": "reject",
+          "delta_star": 0.011111111111
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.012333333333,
+          "hi": 0.003777777778,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.008333333333,
+          "hi": 0.005111111111,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.067966573816,
+          "hi": 0.088579387187,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.103342618384,
+          "hi": 0.13008356546,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.103342618384
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.11782729805,
+          "hi": 0.139554317549,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.11782729805
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.102228412256,
+          "hi": 0.067966573816,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.085236768802,
+          "hi": 0.109331476323,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.085236768802
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.097353760446,
+          "hi": 0.11782729805,
+          "tau": 0.0,
+          "action": "deploy",
+          "delta_star": 0.097353760446
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.037883008357,
+          "hi": -0.011142061281,
+          "tau": 0.0,
+          "action": "reject",
+          "delta_star": 0.011142061281
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.019080779944,
+          "hi": 0.004735376045,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": -0.006267409471,
+          "hi": 0.010027855153,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.030222841226,
+          "hi": -0.008495821727,
+          "tau": 0.0,
+          "action": "reject",
+          "delta_star": 0.008495821727
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.014484679666,
+          "hi": 0.004874651811,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.007660167131,
+          "hi": 0.006267409471,
+          "tau": 0.0,
+          "action": "audit",
+          "delta_star": 0.0
+        }
+      ]
+    },
+    {
+      "tau": 0.02,
+      "summary": {
+        "deploy": {
+          "n": 12,
+          "n_positive": 12,
+          "min": 0.020947075208999997,
+          "median": 0.06389616217899999,
+          "max": 0.146111111111
+        },
+        "reject": {
+          "n": 18,
+          "n_positive": 18,
+          "min": 0.005444444444,
+          "median": 0.017066542865999998,
+          "max": 0.031142061281
+        },
+        "audit": {
+          "n": 6,
+          "n_positive": 0,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      },
+      "cells": [
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.036629526462,
+          "hi": 0.053621169916,
+          "tau": 0.02,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.065598885794,
+          "hi": 0.078690807799,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.045598885793999996
+        },
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.081754874652,
+          "hi": 0.08704735376,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.061754874652
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.068662952646,
+          "hi": 0.032033426184,
+          "tau": 0.02,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.040947075209,
+          "hi": 0.051949860724,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.020947075208999997
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.052924791086,
+          "hi": 0.057242339833,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.032924791085999994
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.023398328691,
+          "hi": -0.010306406685,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.030306406685000002
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.008077994429,
+          "hi": 0.00208913649,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.01791086351
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": 0.000139275766,
+          "hi": 0.004874651811,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.015125348189
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.01504178273,
+          "hi": -0.009749303621,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.029749303621
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.004874651811,
+          "hi": -0.000557103064,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.020557103064
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.00278551532,
+          "hi": 0.001114206128,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.018885793872
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.051222222222,
+          "hi": 0.121777777778,
+          "tau": 0.02,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.134888888889,
+          "hi": 0.167555555556,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.114888888889
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.166111111111,
+          "hi": 0.183,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.146111111111
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.123,
+          "hi": 0.05,
+          "tau": 0.02,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.057555555556,
+          "hi": 0.088,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.037555555556
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.082555555556,
+          "hi": 0.099333333333,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.062555555556
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.041555555556,
+          "hi": -0.008888888889,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.028888888889
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.017444444444,
+          "hi": 0.005444444444,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.014555555556
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": -0.003555555556,
+          "hi": 0.014555555556,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.005444444444
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.028,
+          "hi": -0.011111111111,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.031111111111
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.012333333333,
+          "hi": 0.003777777778,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.016222222222
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.008333333333,
+          "hi": 0.005111111111,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.014888888889000002
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.067966573816,
+          "hi": 0.088579387187,
+          "tau": 0.02,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.103342618384,
+          "hi": 0.13008356546,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.08334261838399999
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.11782729805,
+          "hi": 0.139554317549,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.09782729805
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.102228412256,
+          "hi": 0.067966573816,
+          "tau": 0.02,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.085236768802,
+          "hi": 0.109331476323,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.065236768802
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.097353760446,
+          "hi": 0.11782729805,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.077353760446
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.037883008357,
+          "hi": -0.011142061281,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.031142061281
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.019080779944,
+          "hi": 0.004735376045,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.015264623955
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": -0.006267409471,
+          "hi": 0.010027855153,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.009972144847
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.030222841226,
+          "hi": -0.008495821727,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.028495821727
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.014484679666,
+          "hi": 0.004874651811,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.015125348189
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.007660167131,
+          "hi": 0.006267409471,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.013732590529
+        }
+      ]
+    },
+    {
+      "tau": 0.05,
+      "summary": {
+        "deploy": {
+          "n": 11,
+          "n_positive": 11,
+          "min": 0.002924791085999995,
+          "median": 0.035236768801999996,
+          "max": 0.11611111111099999
+        },
+        "reject": {
+          "n": 19,
+          "n_positive": 19,
+          "min": 0.017966573816000003,
+          "median": 0.046222222222,
+          "max": 0.061142061281
+        },
+        "audit": {
+          "n": 6,
+          "n_positive": 0,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      },
+      "cells": [
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.036629526462,
+          "hi": 0.053621169916,
+          "tau": 0.05,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.065598885794,
+          "hi": 0.078690807799,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.015598885793999998
+        },
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.081754874652,
+          "hi": 0.08704735376,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.031754874652
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.068662952646,
+          "hi": 0.032033426184,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.017966573816000003
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.040947075209,
+          "hi": 0.051949860724,
+          "tau": 0.05,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.052924791086,
+          "hi": 0.057242339833,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.002924791085999995
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.023398328691,
+          "hi": -0.010306406685,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.060306406685
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.008077994429,
+          "hi": 0.00208913649,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.047910863510000005
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": 0.000139275766,
+          "hi": 0.004874651811,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.045125348189000006
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.01504178273,
+          "hi": -0.009749303621,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.059749303621000005
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.004874651811,
+          "hi": -0.000557103064,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.050557103064000006
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.00278551532,
+          "hi": 0.001114206128,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.048885793872000004
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.051222222222,
+          "hi": 0.121777777778,
+          "tau": 0.05,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.134888888889,
+          "hi": 0.167555555556,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.084888888889
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.166111111111,
+          "hi": 0.183,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.11611111111099999
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.123,
+          "hi": 0.05,
+          "tau": 0.05,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.057555555556,
+          "hi": 0.088,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.0075555555559999946
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.082555555556,
+          "hi": 0.099333333333,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.032555555555999996
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.041555555556,
+          "hi": -0.008888888889,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.058888888889
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.017444444444,
+          "hi": 0.005444444444,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.04455555555600001
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": -0.003555555556,
+          "hi": 0.014555555556,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.035444444444
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.028,
+          "hi": -0.011111111111,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.061111111111000004
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.012333333333,
+          "hi": 0.003777777778,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.046222222222
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.008333333333,
+          "hi": 0.005111111111,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.044888888889
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.067966573816,
+          "hi": 0.088579387187,
+          "tau": 0.05,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.103342618384,
+          "hi": 0.13008356546,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.05334261838399999
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.11782729805,
+          "hi": 0.139554317549,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.06782729805
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.102228412256,
+          "hi": 0.067966573816,
+          "tau": 0.05,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.085236768802,
+          "hi": 0.109331476323,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.035236768801999996
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.097353760446,
+          "hi": 0.11782729805,
+          "tau": 0.05,
+          "action": "deploy",
+          "delta_star": 0.047353760445999996
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.037883008357,
+          "hi": -0.011142061281,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.061142061281
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.019080779944,
+          "hi": 0.004735376045,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.045264623955
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": -0.006267409471,
+          "hi": 0.010027855153,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.039972144847
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.030222841226,
+          "hi": -0.008495821727,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.058495821727000005
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.014484679666,
+          "hi": 0.004874651811,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.045125348189000006
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.007660167131,
+          "hi": 0.006267409471,
+          "tau": 0.05,
+          "action": "reject",
+          "delta_star": 0.043732590529000005
+        }
+      ]
+    },
+    {
+      "tau": 0.1,
+      "summary": {
+        "deploy": {
+          "n": 4,
+          "n_positive": 4,
+          "min": 0.00334261838399999,
+          "median": 0.026358093469499994,
+          "max": 0.06611111111099999
+        },
+        "reject": {
+          "n": 29,
+          "n_positive": 29,
+          "min": 0.0006666666670000071,
+          "median": 0.09455555555600001,
+          "max": 0.111142061281
+        },
+        "audit": {
+          "n": 3,
+          "n_positive": 0,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      },
+      "cells": [
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.036629526462,
+          "hi": 0.053621169916,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.046378830084000004
+        },
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.065598885794,
+          "hi": 0.078690807799,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.021309192201
+        },
+        {
+          "domain": "crcval",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.081754874652,
+          "hi": 0.08704735376,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.012952646240000004
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.068662952646,
+          "hi": 0.032033426184,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.067966573816
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.040947075209,
+          "hi": 0.051949860724,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.048050139276000006
+        },
+        {
+          "domain": "crcval",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.052924791086,
+          "hi": 0.057242339833,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.04275766016700001
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.023398328691,
+          "hi": -0.010306406685,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.11030640668500001
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.008077994429,
+          "hi": 0.00208913649,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.09791086351
+        },
+        {
+          "domain": "crcval",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": 0.000139275766,
+          "hi": 0.004874651811,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.09512534818900001
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.01504178273,
+          "hi": -0.009749303621,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.10974930362100001
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.004874651811,
+          "hi": -0.000557103064,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.10055710306400001
+        },
+        {
+          "domain": "crcval",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.00278551532,
+          "hi": 0.001114206128,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.098885793872
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.051222222222,
+          "hi": 0.121777777778,
+          "tau": 0.1,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.134888888889,
+          "hi": 0.167555555556,
+          "tau": 0.1,
+          "action": "deploy",
+          "delta_star": 0.03488888888899999
+        },
+        {
+          "domain": "nct9000",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.166111111111,
+          "hi": 0.183,
+          "tau": 0.1,
+          "action": "deploy",
+          "delta_star": 0.06611111111099999
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.123,
+          "hi": 0.05,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.05
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.057555555556,
+          "hi": 0.088,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.01200000000000001
+        },
+        {
+          "domain": "nct9000",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.082555555556,
+          "hi": 0.099333333333,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.0006666666670000071
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.041555555556,
+          "hi": -0.008888888889,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.108888888889
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.017444444444,
+          "hi": 0.005444444444,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.09455555555600001
+        },
+        {
+          "domain": "nct9000",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": -0.003555555556,
+          "hi": 0.014555555556,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.08544444444400001
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.028,
+          "hi": -0.011111111111,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.111111111111
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.012333333333,
+          "hi": 0.003777777778,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.09622222222200001
+        },
+        {
+          "domain": "nct9000",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.008333333333,
+          "hi": 0.005111111111,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.094888888889
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "resnet18",
+          "lo": -0.067966573816,
+          "hi": 0.088579387187,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.011420612813000011
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "ctranspath",
+          "lo": 0.103342618384,
+          "hi": 0.13008356546,
+          "tau": 0.1,
+          "action": "deploy",
+          "delta_star": 0.00334261838399999
+        },
+        {
+          "domain": "pm7180",
+          "a": "physics",
+          "b": "phikon",
+          "lo": 0.11782729805,
+          "hi": 0.139554317549,
+          "tau": 0.1,
+          "action": "deploy",
+          "delta_star": 0.017827298049999996
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "physics",
+          "lo": -0.102228412256,
+          "hi": 0.067966573816,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.032033426184
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "ctranspath",
+          "lo": 0.085236768802,
+          "hi": 0.109331476323,
+          "tau": 0.1,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "resnet18",
+          "b": "phikon",
+          "lo": 0.097353760446,
+          "hi": 0.11782729805,
+          "tau": 0.1,
+          "action": "audit",
+          "delta_star": 0.0
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "physics",
+          "lo": -0.037883008357,
+          "hi": -0.011142061281,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.111142061281
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "resnet18",
+          "lo": -0.019080779944,
+          "hi": 0.004735376045,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.095264623955
+        },
+        {
+          "domain": "pm7180",
+          "a": "ctranspath",
+          "b": "phikon",
+          "lo": -0.006267409471,
+          "hi": 0.010027855153,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.089972144847
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "physics",
+          "lo": -0.030222841226,
+          "hi": -0.008495821727,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.10849582172700001
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "resnet18",
+          "lo": -0.014484679666,
+          "hi": 0.004874651811,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.09512534818900001
+        },
+        {
+          "domain": "pm7180",
+          "a": "phikon",
+          "b": "ctranspath",
+          "lo": -0.007660167131,
+          "hi": 0.006267409471,
+          "tau": 0.1,
+          "action": "reject",
+          "delta_star": 0.093732590529
+        }
+      ]
+    }
+  ],
+  "paper_c_blocks": [
+    {
+      "q": 0.02,
+      "summary": {
+        "deploy": {
+          "n": 0,
+          "n_positive": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        },
+        "reject": {
+          "n": 4,
+          "n_positive": 4,
+          "min": 0.014107651309979184,
+          "median": 0.0177528196105668,
+          "max": 0.018441882279550813
+        },
+        "audit": {
+          "n": 0,
+          "n_positive": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        }
+      },
+      "blocks": [
+        {
+          "q": 0.02,
+          "block": "0-6",
+          "N": 51924,
+          "C": 1964,
+          "lo_abs": 0.0003292561336452587,
+          "hi_abs": 0.001558117720449187,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.018441882279550813
+        },
+        {
+          "q": 0.02,
+          "block": "6-24",
+          "N": 160462,
+          "C": 5390,
+          "lo_abs": 0.001431618200981888,
+          "hi_abs": 0.0020707686569657884,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.017929231343034212
+        },
+        {
+          "q": 0.02,
+          "block": "24-48",
+          "N": 84258,
+          "C": 1600,
+          "lo_abs": 0.001587896401444351,
+          "hi_abs": 0.0024235921219006133,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.017576407878099387
+        },
+        {
+          "q": 0.02,
+          "block": "48+",
+          "N": 22025,
+          "C": 519,
+          "lo_abs": 0.0039146887674139175,
+          "hi_abs": 0.005892348690020816,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.014107651309979184
+        }
+      ]
+    },
+    {
+      "q": 0.05,
+      "summary": {
+        "deploy": {
+          "n": 1,
+          "n_positive": 1,
+          "min": 0.009426740909457887,
+          "median": 0.009426740909457887,
+          "max": 0.009426740909457887
+        },
+        "reject": {
+          "n": 3,
+          "n_positive": 3,
+          "min": 0.018949360593328544,
+          "median": 0.019244563244349016,
+          "max": 0.01937813934855949
+        },
+        "audit": {
+          "n": 0,
+          "n_positive": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        }
+      },
+      "blocks": [
+        {
+          "q": 0.05,
+          "block": "0-6",
+          "N": 51924,
+          "C": 533,
+          "lo_abs": 0.00045155610985269556,
+          "hi_abs": 0.001050639406671455,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.018949360593328544
+        },
+        {
+          "q": 0.05,
+          "block": "6-24",
+          "N": 160462,
+          "C": 1636,
+          "lo_abs": 0.00042864421055908443,
+          "hi_abs": 0.000755436755650984,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.019244563244349016
+        },
+        {
+          "q": 0.05,
+          "block": "24-48",
+          "N": 84258,
+          "C": 378,
+          "lo_abs": 0.00023265761388741203,
+          "hi_abs": 0.0006218606514405093,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.01937813934855949
+        },
+        {
+          "q": 0.05,
+          "block": "48+",
+          "N": 22025,
+          "C": 2050,
+          "lo_abs": 0.029426740909457887,
+          "hi_abs": 0.034863837978169804,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.009426740909457887
+        }
+      ]
+    },
+    {
+      "q": 0.1,
+      "summary": {
+        "deploy": {
+          "n": 1,
+          "n_positive": 1,
+          "min": 0.011121113225227044,
+          "median": 0.011121113225227044,
+          "max": 0.011121113225227044
+        },
+        "reject": {
+          "n": 3,
+          "n_positive": 3,
+          "min": 0.019830504648880514,
+          "median": 0.019873394520488783,
+          "max": 0.019924105020933988
+        },
+        "audit": {
+          "n": 0,
+          "n_positive": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        }
+      },
+      "blocks": [
+        {
+          "q": 0.1,
+          "block": "0-6",
+          "N": 51924,
+          "C": 42,
+          "lo_abs": -1.5424016091368587e-05,
+          "hi_abs": 0.0001694953511194866,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.019830504648880514
+        },
+        {
+          "q": 0.1,
+          "block": "6-24",
+          "N": 160462,
+          "C": 195,
+          "lo_abs": 2.296264253637189e-05,
+          "hi_abs": 0.0001266054795112157,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.019873394520488783
+        },
+        {
+          "q": 0.1,
+          "block": "24-48",
+          "N": 84258,
+          "C": 24,
+          "lo_abs": -4.685123622019217e-06,
+          "hi_abs": 7.589497906601266e-05,
+          "tau": 0.02,
+          "action": "reject",
+          "delta_star": 0.019924105020933988
+        },
+        {
+          "q": 0.1,
+          "block": "48+",
+          "N": 22025,
+          "C": 2332,
+          "lo_abs": 0.031121113225227044,
+          "hi_abs": 0.036892507660130504,
+          "tau": 0.02,
+          "action": "deploy",
+          "delta_star": 0.011121113225227044
+        }
+      ]
+    }
+  ]
+}

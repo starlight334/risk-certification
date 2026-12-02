@@ -1,0 +1,865 @@
+{
+  "cohorts": [
+    {
+      "cohort": "CRC-VAL-7k",
+      "n_cases": 7180,
+      "triple_bounds": {
+        "physics-resnet18-ctranspath": {
+          "lower": 0.0026462395543175527,
+          "upper": 0.004735376044568265
+        },
+        "physics-resnet18-phikon": {
+          "lower": 0.0012534818941504215,
+          "upper": 0.00194986072423399
+        },
+        "physics-ctranspath-phikon": {
+          "lower": 0.0008356545961002793,
+          "upper": 0.00194986072423399
+        },
+        "resnet18-ctranspath-phikon": {
+          "lower": 0.0018105849582172738,
+          "upper": 0.0025069637883008357
+        }
+      },
+      "max_gap_pair": {
+        "S": "physics-resnet18-ctranspath",
+        "T": "physics-ctranspath-phikon"
+      },
+      "max_gap_interval_minus_joint": 1.9949319973733282e-17,
+      "max_gap_interval_upper": 0.003899721448467986,
+      "max_gap_joint_max": 0.003899721448467966,
+      "max_gap_true_diff": 0.002785515320334262,
+      "n_pairs": 12,
+      "n_certified_joint": 3,
+      "n_certified_interval": 3,
+      "pairs": [
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": 0.0023676880222841226,
+          "interval_upper": 0.0034818941504178437,
+          "joint_max": 0.0034818941504178302,
+          "joint_min": 0.0006963788300835632,
+          "gap_interval_minus_joint": 1.3444106938820255e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.002785515320334262,
+          "interval_upper": 0.003899721448467986,
+          "joint_max": 0.003899721448467966,
+          "joint_min": 0.0006963788300835688,
+          "gap_interval_minus_joint": 1.9949319973733282e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": 0.0020891364902506965,
+          "interval_upper": 0.0029247910863509914,
+          "joint_max": 0.002924791086350992,
+          "joint_min": 0.00013927576601671697,
+          "gap_interval_minus_joint": -4.336808689942018e-19,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.0023676880222841226,
+          "interval_upper": -0.0006963788300835628,
+          "joint_max": -0.0006963788300835632,
+          "joint_min": -0.0034818941504178302,
+          "gap_interval_minus_joint": 4.336808689942018e-19,
+          "joint_radius_negative": 0.0003481894150417816,
+          "interval_radius_negative": 0.0003481894150417814
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.0004178272980501393,
+          "interval_upper": 0.0011142061281337106,
+          "joint_max": 0.0011142061281337046,
+          "joint_min": -0.0006963788300835688,
+          "gap_interval_minus_joint": 6.071532165918825e-18,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": -0.00027855153203342614,
+          "interval_upper": 0.0001392757660167161,
+          "joint_max": 0.00013927576601671654,
+          "joint_min": -0.0012534818941504142,
+          "gap_interval_minus_joint": -4.336808689942018e-19,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.002785515320334262,
+          "interval_upper": -0.0006963788300835628,
+          "joint_max": -0.0006963788300835688,
+          "joint_min": -0.003899721448467966,
+          "gap_interval_minus_joint": 6.071532165918825e-18,
+          "joint_radius_negative": 0.0003481894150417844,
+          "interval_radius_negative": 0.0003481894150417814
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": -0.0004178272980501393,
+          "interval_upper": 0.0006963788300835684,
+          "joint_max": 0.0006963788300835688,
+          "joint_min": -0.0011142061281337046,
+          "gap_interval_minus_joint": -4.336808689942018e-19,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": -0.0006963788300835655,
+          "interval_upper": 0.0001392757660167161,
+          "joint_max": 0.00013927576601671654,
+          "joint_min": -0.001671309192200543,
+          "gap_interval_minus_joint": -4.336808689942018e-19,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.0020891364902506965,
+          "interval_upper": -0.00013927576601671697,
+          "joint_max": -0.00013927576601671697,
+          "joint_min": -0.002924791086350992,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 6.963788300835849e-05,
+          "interval_radius_negative": 6.963788300835849e-05
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": 0.00027855153203342614,
+          "interval_upper": 0.0012534818941504142,
+          "joint_max": 0.0012534818941504142,
+          "joint_min": -0.00013927576601671654,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.0006963788300835655,
+          "interval_upper": 0.0016713091922005564,
+          "joint_max": 0.001671309192200543,
+          "joint_min": -0.00013927576601671654,
+          "gap_interval_minus_joint": 1.3444106938820255e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        }
+      ]
+    },
+    {
+      "cohort": "NCT-CRC-9k",
+      "n_cases": 9000,
+      "triple_bounds": {
+        "physics-resnet18-ctranspath": {
+          "lower": 0.011888888888888886,
+          "upper": 0.017333333333333326
+        },
+        "physics-resnet18-phikon": {
+          "lower": 0.005333333333333329,
+          "upper": 0.009111111111111125
+        },
+        "physics-ctranspath-phikon": {
+          "lower": 0.0040000000000000036,
+          "upper": 0.007888888888888862
+        },
+        "resnet18-ctranspath-phikon": {
+          "lower": 0.004111111111111107,
+          "upper": 0.00788888888888889
+        }
+      },
+      "max_gap_pair": {
+        "S": "physics-resnet18-ctranspath",
+        "T": "physics-resnet18-phikon"
+      },
+      "max_gap_interval_minus_joint": 0.00016666666666668994,
+      "max_gap_interval_upper": 0.011999999999999997,
+      "max_gap_joint_max": 0.011833333333333307,
+      "max_gap_true_diff": 0.006666666666666667,
+      "n_pairs": 12,
+      "n_certified_joint": 3,
+      "n_certified_interval": 3,
+      "pairs": [
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": 0.006666666666666667,
+          "interval_upper": 0.011999999999999997,
+          "joint_max": 0.011833333333333307,
+          "joint_min": 0.002777777777777761,
+          "gap_interval_minus_joint": 0.00016666666666668994,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.007777777777777778,
+          "interval_upper": 0.013333333333333322,
+          "joint_max": 0.013333333333333308,
+          "joint_min": 0.003999999999999976,
+          "gap_interval_minus_joint": 1.3877787807814457e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": 0.0074444444444444445,
+          "interval_upper": 0.013222222222222219,
+          "joint_max": 0.013222222222222219,
+          "joint_min": 0.00399999999999999,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.006666666666666667,
+          "interval_upper": -0.002777777777777761,
+          "joint_max": -0.002777777777777761,
+          "joint_min": -0.011833333333333307,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 0.0013888888888888805,
+          "interval_radius_negative": 0.0013888888888888805
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.0011111111111111113,
+          "interval_upper": 0.005111111111111122,
+          "joint_max": 0.005111111111111122,
+          "joint_min": -0.002555555555555533,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": 0.0007777777777777778,
+          "interval_upper": 0.005000000000000018,
+          "joint_max": 0.005000000000000032,
+          "joint_min": -0.002555555555555561,
+          "gap_interval_minus_joint": -1.3877787807814457e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.007777777777777778,
+          "interval_upper": -0.004000000000000024,
+          "joint_max": -0.003999999999999976,
+          "joint_min": -0.013333333333333308,
+          "gap_interval_minus_joint": -4.85722573273506e-17,
+          "joint_radius_negative": 0.001999999999999988,
+          "interval_radius_negative": 0.002000000000000012
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": -0.0011111111111111113,
+          "interval_upper": 0.002555555555555533,
+          "joint_max": 0.002555555555555533,
+          "joint_min": -0.005111111111111122,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": -0.0003333333333333334,
+          "interval_upper": 0.003777777777777755,
+          "joint_max": 0.003777777777777769,
+          "joint_min": -0.003888888888888886,
+          "gap_interval_minus_joint": -1.3877787807814457e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.0074444444444444445,
+          "interval_upper": -0.003999999999999997,
+          "joint_max": -0.00399999999999999,
+          "joint_min": -0.013222222222222219,
+          "gap_interval_minus_joint": -6.938893903907228e-18,
+          "joint_radius_negative": 0.001999999999999995,
+          "interval_radius_negative": 0.0019999999999999983
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": -0.0007777777777777778,
+          "interval_upper": 0.002555555555555561,
+          "joint_max": 0.002555555555555561,
+          "joint_min": -0.005000000000000032,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.0003333333333333334,
+          "interval_upper": 0.003888888888888886,
+          "joint_max": 0.003888888888888886,
+          "joint_min": -0.003777777777777769,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        }
+      ]
+    },
+    {
+      "cohort": "PathMNIST-7k",
+      "n_cases": 7180,
+      "triple_bounds": {
+        "physics-resnet18-ctranspath": {
+          "lower": 0.00724233983286908,
+          "upper": 0.011977715877437308
+        },
+        "physics-resnet18-phikon": {
+          "lower": 0.0045961002785515365,
+          "upper": 0.009470752089136503
+        },
+        "physics-ctranspath-phikon": {
+          "lower": 0.003203342618384404,
+          "upper": 0.009331476323119786
+        },
+        "resnet18-ctranspath-phikon": {
+          "lower": 0.004596100278551526,
+          "upper": 0.009331476323119772
+        }
+      },
+      "max_gap_pair": {
+        "S": "physics-resnet18-ctranspath",
+        "T": "physics-resnet18-phikon"
+      },
+      "max_gap_interval_minus_joint": 0.001044568245125322,
+      "max_gap_interval_upper": 0.007381615598885772,
+      "max_gap_joint_max": 0.00633704735376045,
+      "max_gap_true_diff": 0.002506963788300836,
+      "n_pairs": 12,
+      "n_certified_joint": 0,
+      "n_certified_interval": 0,
+      "pairs": [
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": 0.002506963788300836,
+          "interval_upper": 0.007381615598885772,
+          "joint_max": 0.00633704735376045,
+          "joint_min": -0.0018105849582172873,
+          "gap_interval_minus_joint": 0.001044568245125322,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.003899721448467967,
+          "interval_upper": 0.008774373259052904,
+          "joint_max": 0.00877437325905292,
+          "joint_min": -0.0020891364902507203,
+          "gap_interval_minus_joint": -1.5612511283791264e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-ctranspath",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            2
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": 0.0018105849582172704,
+          "interval_upper": 0.007381615598885782,
+          "joint_max": 0.007381615598885782,
+          "joint_min": -0.0020891364902507065,
+          "gap_interval_minus_joint": 0.0,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.002506963788300836,
+          "interval_upper": 0.002228412256267423,
+          "joint_max": 0.0018105849582172873,
+          "joint_min": -0.00633704735376045,
+          "gap_interval_minus_joint": 0.00041782729805013574,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.0013927576601671307,
+          "interval_upper": 0.006267409470752099,
+          "joint_max": 0.006128133704735361,
+          "joint_min": -0.004735376044568251,
+          "gap_interval_minus_joint": 0.00013927576601673736,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-resnet18-phikon",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            1,
+            3
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": -0.0006963788300835656,
+          "interval_upper": 0.0048746518105849766,
+          "joint_max": 0.004874651810584968,
+          "joint_min": -0.0047353760445682375,
+          "gap_interval_minus_joint": 8.673617379884035e-18,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.003899721448467967,
+          "interval_upper": 0.0020891364902507065,
+          "joint_max": 0.0020891364902507203,
+          "joint_min": -0.00877437325905292,
+          "gap_interval_minus_joint": -1.3877787807814457e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": -0.0013927576601671307,
+          "interval_upper": 0.00473537604456825,
+          "joint_max": 0.004735376044568251,
+          "joint_min": -0.006128133704735361,
+          "gap_interval_minus_joint": -1.734723475976807e-18,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "physics-ctranspath-phikon",
+          "T": "resnet18-ctranspath-phikon",
+          "S_members": [
+            0,
+            2,
+            3
+          ],
+          "T_members": [
+            1,
+            2,
+            3
+          ],
+          "true_diff": -0.0020891364902506965,
+          "interval_upper": 0.00473537604456826,
+          "joint_max": 0.004735376044568251,
+          "joint_min": -0.006128133704735375,
+          "gap_interval_minus_joint": 8.673617379884035e-18,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-resnet18-ctranspath",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            2
+          ],
+          "true_diff": -0.0018105849582172704,
+          "interval_upper": 0.0020891364902506926,
+          "joint_max": 0.0020891364902507065,
+          "joint_min": -0.007381615598885782,
+          "gap_interval_minus_joint": -1.3877787807814457e-17,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-resnet18-phikon",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            1,
+            3
+          ],
+          "true_diff": 0.0006963788300835656,
+          "interval_upper": 0.004735376044568236,
+          "joint_max": 0.0047353760445682375,
+          "joint_min": -0.004874651810584968,
+          "gap_interval_minus_joint": -1.734723475976807e-18,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        },
+        {
+          "S": "resnet18-ctranspath-phikon",
+          "T": "physics-ctranspath-phikon",
+          "S_members": [
+            1,
+            2,
+            3
+          ],
+          "T_members": [
+            0,
+            2,
+            3
+          ],
+          "true_diff": 0.0020891364902506965,
+          "interval_upper": 0.006128133704735368,
+          "joint_max": 0.006128133704735375,
+          "joint_min": -0.004735376044568251,
+          "gap_interval_minus_joint": -6.938893903907228e-18,
+          "joint_radius_negative": 0.0,
+          "interval_radius_negative": 0.0
+        }
+      ]
+    }
+  ]
+}

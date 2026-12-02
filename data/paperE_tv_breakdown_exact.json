@@ -1,0 +1,38 @@
+{
+  "spec": "C:\\Users\\16948\\Documents\\\u533b\u5b66\u6559\u80b2\\04_theory_advance\\PAPER_E_BUNDLE\\paperE_threshold_adaptive_spec_v2.json",
+  "tau": 0.25,
+  "pair": [
+    2,
+    [
+      0,
+      1
+    ]
+  ],
+  "action_lawA": "reject",
+  "action_lawB_base": "audit",
+  "base_interval_B": [
+    0.17101,
+    0.444431
+  ],
+  "margin_B": 0.07899,
+  "sensitivity": 2.0,
+  "delta_exact": 0.039495,
+  "tv_perturbation": 0.039495,
+  "pB_perturbed": [
+    0.006955,
+    0.015388,
+    0.182808,
+    0.039088,
+    0.028775,
+    0.206861,
+    0.064974,
+    0.45515100000000003
+  ],
+  "min_atom_perturbed": 0.006955,
+  "perturbed_interval_B": [
+    0.2500000000000001,
+    0.483926
+  ],
+  "action_lawB_perturbed": "deploy",
+  "fixed_pair_settles_both_at_delta": true
+}

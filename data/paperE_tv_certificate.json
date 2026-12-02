@@ -1,0 +1,66 @@
+{
+  "spec": "C:\\Users\\16948\\Documents\\\u533b\u5b66\u6559\u80b2\\04_theory_advance\\PAPER_E_BUNDLE\\paperE_threshold_adaptive_spec_v2.json",
+  "tau": 0.25,
+  "q1": [
+    1
+  ],
+  "q2A": [
+    0,
+    1
+  ],
+  "q2B": [
+    0,
+    2
+  ],
+  "fixed_pair_count": 15,
+  "delta_fixed_certified": 0.039495,
+  "delta_tree_certified": 0.052112500000000006,
+  "delta_certified": 0.039495,
+  "branches": [
+    {
+      "y": 0.590861,
+      "q2": [
+        0,
+        1
+      ],
+      "action": "reject",
+      "margin": 0.151785,
+      "lip": 1.0,
+      "action_radius": 0.151785,
+      "branch_margin": 0.07042350000000008,
+      "radius": 0.07042350000000008
+    },
+    {
+      "y": 0.731708,
+      "q2": [
+        0,
+        2
+      ],
+      "action": "deploy",
+      "margin": 0.10422500000000001,
+      "lip": 2.0,
+      "action_radius": 0.052112500000000006,
+      "branch_margin": 0.07042349999999997,
+      "radius": 0.052112500000000006
+    }
+  ],
+  "min_fixed_pair_radius": 0.039495,
+  "max_fixed_pair_radius": 0.25,
+  "fixed_radii": [
+    0.25,
+    0.25,
+    0.19443100000000002,
+    0.25,
+    0.05134500000000003,
+    0.25,
+    0.19443100000000002,
+    0.11142700000000005,
+    0.23063,
+    0.039495,
+    0.25,
+    0.23063,
+    0.091526,
+    0.19443100000000002,
+    0.0734265
+  ]
+}
